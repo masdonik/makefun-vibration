@@ -1,7 +1,5 @@
-# Vibration trend classifier
+[![make.fun · u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08](https://make.fun/badge/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08.svg)](https://make.fun/bounty/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08?utm_source=github&utm_medium=readme&utm_campaign=u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08)
+[![rank](https://make.fun/badge/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08/masdonik/makefun-vibration/rank.svg)](https://make.fun/bounty/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08)
+[![reward](https://make.fun/badge/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08/masdonik/makefun-vibration/reward.svg)](https://make.fun/bounty/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08?utm_source=github&utm_medium=readme&utm_campaign=u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08)
 
-`main.py` (Python 3.13, standard library only) reads each `/input/<id>.in` and writes `/output/<id>.out` with a `label` and an `onset_time`.
-
-Steps: find the inactive floor; apply the insufficient-data rules (fewer than 15 active readings, under 14 days, a late departure of 2 to 5 readings); remove sensor glitches and restart transients; then fit one change to the baseline and choose between `no_change`, `spike_recovery`, `step_stable` and `sustained_rise`. Onset comes from the fitted change (middle of the gap for an abrupt step, the start of a ramp, the start of an elevation, the hinge of a rise).
-
-License: MIT.
+A standard-library Python 3.13 classifier that labels each vibration series (sustained rise, step, spike recovery, no change, insufficient data) and estimates its onset time.
